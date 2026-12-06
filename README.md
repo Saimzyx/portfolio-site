@@ -19,7 +19,7 @@ The desktop composition scales proportionally from Canva’s 1122.52 × 793.70 c
    npm.cmd run dev
    ```
 
-4. Open [http://localhost:3000](http://localhost:3000).
+4. Open (https://portfolio-site-smoky-six-99.vercel.app/)
 
 Use `npm` instead of `npm.cmd` on macOS and Linux. The `.cmd` form works in Windows PowerShell without changing its script execution policy.
 
